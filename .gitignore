@@ -215,6 +215,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+<<<<<<< HEAD
 # Large data files
 dataset.rar
 saved_model/
@@ -230,3 +231,6 @@ venv/
 # Python cache
 __pycache__/
 *.pyc
+=======
+dataset/
+>>>>>>> 5d3275deff35bc8fe5ffaf91f0d3c1d859a4c1ad
